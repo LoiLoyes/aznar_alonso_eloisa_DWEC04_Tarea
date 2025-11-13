@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Ejercicio 2</title>
+        <script defer src="Ejercicio2.js"></script>
+        <style>
+            body {
+                width: auto;
+                height: auto;
+                background-color: rgb(247, 149, 146);
+            }
+
+            h1 {
+                width: auto;
+                height: auto;
+                border-radius: 10px;
+                padding: 10px;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                font-size: x-large;
+                color: white;
+                text-align: center;
+                background-color: rgb(64, 133, 251);
+            }
+
+            h2 {
+                width: auto;
+                height: auto;
+                border-radius: 10px;
+                padding: 10px;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                font-size: medium;
+                color: white;
+                text-align: center;
+                background-color: rgb(64, 133, 251);
+            }
+
+            #enunciado {
+                width: auto;
+                height: auto;
+                border-radius: 10px;
+                padding: 10px;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                font-size: medium;
+                color: black;
+                text-align: center;
+                background-color: rgb(251, 98, 93);
+            }
+
+            #boton{      
+                background-color: rgb(25, 92, 208);
+                border-radius: 10px;
+                padding: 8px;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                font-size: medium;
+                color: white;
+            }
+
+            #contenedor {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+            #boton:hover {
+                background-color: rgb(68, 163, 204);
+            }
+
+            #boton:active {
+                background-color: rgb(251, 98, 93);
+            }
+
+            #index{
+                
+                background-color: rgb(25, 92, 208);
+                border-radius: 10px;
+                padding: 8px;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                font-size: medium;
+                color: white;
+                margin: 20px;
+            }
+
+            #contenedorIndex {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+            footer {
+                position: fixed;
+                bottom: 0;
+                font-family: Arial, Helvetica, sans-serif;
+                color: black;
+                text-align: center;
+                padding: 15px;   
+                width: 100%;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>EJERCICIO 2</h1>
+            <p id="enunciado">
+                ABRIR CON F12 LA CONSOLA PARA VER SI FUNCIONAN CORRECTAMENTE LOS APARTADOS.
+                Define una clase que permita crear objetos de tipo banco con las siguientes características:
+            </p>
+        
+        <h2>Creamos el objeto de tipo Banco asignándole un nombre (6)</h2>
+        <form id="nombreBanco">
+            <label>Da un nombre al banco</label>
+            <input type="text" id="formNombreBanco" name="formNombreBanco" placeholder="Nombre de tu banco" required>
+            <button type="submit">Enviar</button>
+        </form>
+
+        <h2>Creamos la cuenta (7)</h2>
+        <form id="crearCuenta">
+            <label>Introduce un código válido de 5 dígitos(del 1 al 59999)</label>
+            <input type="number" id="codigo" name="codigo" placeholder="Introduce un código" required>
+            
+            <label>Introduce un Saldo Inicial</label>
+            <input type="number" id="saldoInicial" name="saldoInicial" placeholder="Saldo inicial">
+
+            <button type="submit">Enviar</button>
+        </form>
+
+        <h2>Actualizamos la cuenta (8)</h2>
+        <form id="actualizarCuenta">
+            <label>Introduce tu código para ingresar o extraer saldo</label>
+            <input type="text" id="codigo2" name="codigo2" placeholder="Ingresa tu código">
+
+            <label>Introduce tu ingreso o extracción(número negativo)</label>
+            <input type="text" id="ingreso" name="ingreso" placeholder="Ingreso o extracción">
+
+            <button type="submit">Enviar</button>
+        </form>
+
+        <h2>Eliminar una cuenta (9)</h2>
+        <form id="eliminarCuenta">
+            <label>Introduce tu código para eliminar la cuenta</label>
+            <input type="text" id="codigo3" name="codigo3" placeholder="Ingresa tu código">
+            <button type="submit">Enviar</button>
+        </form>
+
+        <h2>Listar cuentas (10)</h2>
+        <div id="listadoCuentas">
+            <button id="boton">Mostrar Cuentas</button>
+        </div>
+        <footer>
+            <div id="contenedorIndex">
+                <a href="index.html" id="index" class="boton">Volver al Index</a>
+            </div>
+            Eloisa Aznar Alonso - Tarea 4 - DWEC - 2ºDAW
+        </footer>
+    </body>
+</html>
